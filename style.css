@@ -1,0 +1,169 @@
+/* Simple styling for QuickBite */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #333;
+    background-color: #ffffff;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #f5f5f5;
+    padding: 15px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+    color: #e86b32;
+}
+
+nav a {
+    color: #333;
+    text-decoration: none;
+    margin-left: 18px;
+}
+
+nav a:hover {
+    color: #e86b32;
+}
+
+section {
+    padding: 35px 8%;
+}
+
+.welcome {
+    text-align: center;
+    background-color: #fff3eb;
+    padding: 55px 8%;
+}
+
+.welcome h2 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.button,
+button {
+    display: inline-block;
+    background-color: #e86b32;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 4px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.button:hover,
+button:hover {
+    background-color: #c95422;
+}
+
+#menu h2,
+#about h2,
+#contact h2 {
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+.food-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.food {
+    border: 1px solid #dddddd;
+    padding: 12px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.food img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.food h3 {
+    margin-bottom: 5px;
+}
+
+.food p {
+    margin: 5px 0;
+    color: #666;
+}
+
+#about {
+    background-color: #f7f7f7;
+    text-align: center;
+}
+
+#about p {
+    max-width: 650px;
+    margin: auto;
+}
+
+form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 10px;
+}
+
+input,
+textarea {
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+}
+
+form button {
+    margin-top: 15px;
+    align-self: flex-start;
+}
+
+footer {
+    text-align: center;
+    background-color: #333333;
+    color: white;
+    padding: 12px;
+}
+
+/* Responsive layout for tablets and phones */
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        margin-top: 10px;
+    }
+
+    nav a {
+        margin: 0 6px;
+    }
+
+    .food-list {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 28px 6%;
+    }
+}
